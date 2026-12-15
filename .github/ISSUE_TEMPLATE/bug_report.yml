@@ -1,0 +1,37 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. A screen recording helps for animation bugs.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Minimal code
+      description: The smallest piece of code that shows the problem.
+      render: tsx
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: anyswipe-swipedeck 1.4.2, react-native 0.81.5, reanimated 4.1.1, gesture-handler 2.28.0
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options: [Android, iOS, Web]
+    validations:
+      required: true
+  - type: dropdown
+    id: expo
+    attributes:
+      label: Do you use Expo?
+      options: ["Yes, development build", "Yes, Expo Go", "No, bare React Native"]

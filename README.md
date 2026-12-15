@@ -1,8 +1,16 @@
 # SwipeDeck
 
+[![npm](https://img.shields.io/npm/v/anyswipe-swipedeck)](https://www.npmjs.com/package/anyswipe-swipedeck)
+[![CI](https://github.com/Wissi00/AnySwipe-SwipeDeck/actions/workflows/ci.yml/badge.svg)](https://github.com/Wissi00/AnySwipe-SwipeDeck/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/npm/l/anyswipe-swipedeck)](LICENSE)
+
 A headless, 4-direction swipe-deck library for React Native. Bring your own card component — SwipeDeck handles gesture detection, 60fps animations, undo history, and batch loading.
 
 Built as the core interaction layer for [AnySwipe](https://anyswipe-ce76c.web.app), a Tinder-style anime and TV show discovery app.
+
+<img src="docs/demo.gif" alt="Cards swiped right, left, up and down, then restored with undo" width="320">
+
+**[Try the demo in your browser](https://wissi00.github.io/AnySwipe-SwipeDeck/)**, no install needed.
 
 ---
 
@@ -261,6 +269,8 @@ interface SwipeDeckRef<T extends object> {
 
 ## Demo App
 
+You can [try the demo online](https://wissi00.github.io/AnySwipe-SwipeDeck/): drag the cards with the mouse or use the buttons.
+
 The `app/` directory contains a working Expo demo app. It renders a stack of colored cards and wires up all four swipe directions, programmatic buttons, undo, and batch loading via `onRemainingChange`.
 
 ### Run locally
@@ -272,7 +282,7 @@ npm install
 npx expo start
 ```
 
-Press `a` for Android or `i` for iOS. You will need a running emulator or a physical device with the Expo Go app installed.
+Press `a` for Android, `i` for iOS or `w` to open it in a browser. You will need a running emulator or a physical device with the Expo Go app installed.
 
 The demo is for testing and learning the API only — it is not the AnySwipe production app.
 
@@ -331,6 +341,12 @@ npx expo start --android
 
 # Lint
 npx expo lint
+
+# Type-check the library and the demo
+npm run typecheck
+
+# Run the unit tests
+npm test
 ```
 
 The library source lives entirely in `lib/`. The Expo app in `app/` is the development harness and is not part of the publishable package.
@@ -339,11 +355,17 @@ The library source lives entirely in `lib/`. The Expo app in `app/` is the devel
 
 ## Contributing
 
-Issues and pull requests are welcome on [GitHub](https://github.com/Wissi00/AnySwipe-SwipeDeck).
+Issues and pull requests are welcome on [GitHub](https://github.com/Wissi00/AnySwipe-SwipeDeck). [CONTRIBUTING.md](CONTRIBUTING.md) explains how to set up the project and what a good pull request looks like.
 
 - Keep changes focused — one concern per PR.
 - Match the existing code style (TypeScript, no default exports from library files).
 - For larger changes or new features, open an issue first to discuss the approach before writing code.
+
+---
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
